@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta property="og:image" content="preview.jpg">
+<meta property="og:title" content="Kareem Mostafa | Web Designer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kareem Mostafa | Web Designer</title>
+<meta name="description" content="Kareem Mostafa, freelance web designer building responsive websites with HTML, CSS and JavaScript.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--navy:#0B1F3A;--on-navy:#F2F6FB;--mint:#3DDBB0;--sky:#7CC4FF;--bg:#F4F6F9;--surface:#FFFFFF;--ink:#12233B;--muted:#5A6B82;--line:#DCE2EA;--accent:#0F5BD8;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A1522;--surface:#112238;--ink:#E8EEF6;--muted:#97A8BE;--line:#22364F;--accent:#6AA2FF;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0A1522;--surface:#112238;--ink:#E8EEF6;--muted:#97A8BE;--line:#22364F;--accent:#6AA2FF;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(var(--line) 1px,transparent 1.5px) 0 0/24px 24px,var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,Segoe UI,Arial,sans-serif;line-height:1.7}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:10}
+a{color:inherit}:focus-visible{outline:3px solid var(--mint);outline-offset:3px}.wrap{max-width:62rem;margin:0 auto}
+.hero{position:relative;overflow:hidden;color:var(--on-navy);padding:1.25rem 1.25rem 6.5rem;background:radial-gradient(48rem 26rem at 90% -15%,rgba(61,219,176,.26),transparent 62%),radial-gradient(36rem 22rem at 0% 105%,rgba(15,91,216,.55),transparent 66%),var(--navy)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(rgba(255,255,255,.14) 1px,transparent 1.5px) 0 0/24px 24px;-webkit-mask-image:linear-gradient(to bottom,#000,transparent 90%);mask-image:linear-gradient(to bottom,#000,transparent 90%)}
+.rings{position:absolute;right:-10rem;top:-10rem;width:38rem;max-width:100vw;opacity:.35;pointer-events:none}
+.wave{display:block;width:100%;height:3.5rem;margin-top:-3.5rem;position:relative;color:var(--bg)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:.5rem 0 2.5rem;position:relative;z-index:1}
+.logo{width:2.7rem;height:2.7rem;border-radius:.8rem;background:var(--mint);color:var(--navy);display:grid;place-items:center;font-weight:800;text-decoration:none}
+.nav ul{list-style:none;display:flex;gap:1.5rem;margin:0;padding:0;align-items:center}
+.nav ul a{text-decoration:none;color:#C9D6E8;font-weight:500;font-size:.95rem}.nav ul a:hover{color:#fff}
+.nav li:last-child a{padding:.55rem 1.1rem;border:1.5px solid #46607F;border-radius:.7rem;color:var(--on-navy);font-weight:700}
+@media (max-width:40rem){.nav li:not(:last-child){display:none}}
+.hero-grid{display:grid;gap:2.5rem;position:relative;z-index:1;align-items:center}
+.hero-art{order:-1;position:relative;width:min(14rem,62vw)}
+.arch{aspect-ratio:4/5;border-radius:999px 999px 1.5rem 1.5rem;overflow:hidden;border:2px solid rgba(61,219,176,.7);background:#12304f;box-shadow:0 30px 60px -20px rgba(0,0,0,.65)}
+.arch img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.hero-art::before{content:"";position:absolute;inset:0;transform:translate(.9rem,.9rem);border-radius:999px 999px 1.5rem 1.5rem;border:1.5px dashed rgba(61,219,176,.55)}
+.fchip{position:absolute;padding:.4rem .9rem;border-radius:999px;background:rgba(17,34,56,.8);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.2);font-weight:700;font-size:.85rem;animation:float 6s ease-in-out infinite;z-index:2}
+.c1{top:10%;left:-.9rem}.c2{top:42%;right:-1.4rem;animation-delay:-2s}.c3{bottom:14%;left:-.9rem;animation-delay:-4s}
+@keyframes float{50%{transform:translateY(-8px)}}
+.tag{display:inline-flex;align-items:center;gap:.55rem;padding:.4rem .95rem;border:1px solid rgba(255,255,255,.22);border-radius:999px;font-size:.9rem;color:#C9D6E8;width:fit-content;font-weight:500}
+.tag::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--mint)}
+.hero-text{display:grid;gap:1.1rem;justify-items:start}
+h1{margin:0;font-size:clamp(2.8rem,9vw,5rem);line-height:1.02;font-weight:800;letter-spacing:-.03em}
+.lead{margin:0;max-width:32rem;color:#B9C7DA;font-size:1.1rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.4rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:0 1.6rem;border-radius:.7rem;font-weight:700;text-decoration:none;font-size:1rem}
+.btn.main{background:var(--mint);color:var(--navy)}.btn.alt{border:1.5px solid #46607F;color:var(--on-navy)}.btn:hover{filter:brightness(1.1)}
+@media (min-width:48rem){.hero{padding-bottom:7rem}.hero-grid{grid-template-columns:1.15fr .85fr;gap:3rem}.hero-art{order:0;width:100%;max-width:19rem;justify-self:center}}
+section{padding:3.5rem 1.25rem 0;scroll-margin-top:1rem}
+h2{margin:0 0 1.5rem;font-size:1.7rem;line-height:1.3;font-weight:800;letter-spacing:-.01em}
+.about-grid{display:grid;gap:1.75rem;align-items:center}
+@media (min-width:48rem){.about-grid{grid-template-columns:1fr 1fr;gap:3rem}}
+.about p{margin:0;color:var(--muted);font-size:1.08rem;max-width:34rem}
+.code{margin:0;background:#0B1F3A;color:#D6E2F2;border-radius:1rem;overflow:hidden;border:1px solid #1D3555;box-shadow:0 24px 40px -24px rgba(11,31,58,.55)}
+.code-bar{display:flex;align-items:center;gap:.4rem;padding:.7rem 1rem;background:#102A4C;font-size:.8rem;color:#8EA4C2}
+.code-bar i{width:.65rem;height:.65rem;border-radius:50%;background:#46607F}.code-bar span{margin-inline-start:.6rem}
+.code pre{margin:0;padding:1.1rem 1.2rem;overflow-x:auto;font:500 .88rem/1.8 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.k{color:#7CC4FF}.s{color:#3DDBB0}.v{color:#C792EA}
+.band{margin-top:3.5rem;padding-bottom:3.5rem;background:var(--surface);border-block:1px solid var(--line)}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.75rem}
+.chips li{padding:.65rem 1.25rem;border:1px solid var(--line);border-radius:999px;background:var(--bg);font-weight:700}
+.work-grid{display:grid;gap:1.25rem}
+@media (min-width:48rem){.work-grid{grid-template-columns:1fr 1fr}}
+.site{display:block;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:1rem;overflow:hidden}
+.site:hover{border-color:var(--accent)}
+.bar{display:flex;align-items:center;gap:.4rem;padding:.65rem .9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar i{width:.6rem;height:.6rem;border-radius:50%;background:var(--line)}
+.bar span{margin-inline-start:.6rem;flex:1;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.1rem .8rem;font-size:.8rem;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.screen{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:6rem 3rem;gap:.6rem;padding:1rem;background:#12304f}
+.screen div{border-radius:.5rem;background:rgba(255,255,255,.1)}
+.screen .s1{grid-column:1/-1;background:linear-gradient(135deg,rgba(61,219,176,.55),rgba(15,91,216,.55))}
+.screen.orange{background:#2a1a0b}.screen.orange .s1{background:linear-gradient(135deg,rgba(255,140,0,.7),rgba(220,38,38,.55))}
+.screen.purple{background:#1e1230}.screen.purple .s1{background:linear-gradient(135deg,rgba(192,38,211,.7),rgba(15,91,216,.55))}
+.cap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1rem;padding:1rem 1.1rem}
+.cap strong{font-size:1.1rem}.cap span{color:var(--muted);flex-basis:100%;font-size:.95rem}.cap b{color:var(--accent);font-weight:700}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;padding:0 1.1rem 1.1rem}.tags i{font-style:normal;font-size:.78rem;font-weight:700;padding:.25rem .65rem;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.contact{display:grid;gap:.75rem}
+@media (min-width:48rem){.contact{grid-template-columns:1fr 1fr}}
+.row{display:flex;justify-content:space-between;align-items:center;gap:1rem;background:var(--surface);border:1px solid var(--line);border-radius:.8rem;padding:.9rem 1.1rem;text-decoration:none;min-height:3.5rem}
+a.row:hover{border-color:var(--accent)}.contact .wide{grid-column:1/-1}
+.row small{color:var(--muted);font-size:.92rem}.row b{font-weight:700;overflow-wrap:anywhere;text-align:end}
+.qrsec{padding-bottom:3.5rem}
+.qr{position:relative;overflow:hidden;display:flex;align-items:center;gap:1.75rem;background:radial-gradient(30rem 16rem at 100% 0%,rgba(15,91,216,.45),transparent 70%),var(--navy);color:var(--on-navy);border-radius:1.2rem;padding:1.75rem}
+.qr::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-radial-gradient(circle at 0% 100%,transparent 0 30px,rgba(61,219,176,.2) 30px 31px)}
+.qr>*{position:relative;z-index:1}
+#qrbox{background:#fff;padding:.75rem;border-radius:.8rem;line-height:0;flex:none}
+#qrbox img,#qrbox canvas{width:9rem!important;height:9rem!important}
+.qr h2{font-size:1.4rem;margin:0 0 .35rem}.qr p{margin:0;color:#B9C7DA}
+@media (max-width:34rem){.qr{flex-direction:column;text-align:center}}
+footer{padding:0 1.25rem 2rem;color:var(--muted);font-size:.9rem;text-align:center}
+@media (prefers-reduced-motion:reduce){.fchip{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <svg class="rings" viewBox="0 0 400 400" fill="none" stroke="#3DDBB0" stroke-width="1.2" aria-hidden="true"><circle cx="200" cy="200" r="40"/><circle cx="200" cy="200" r="80"/><circle cx="200" cy="200" r="120"/><circle cx="200" cy="200" r="160"/><circle cx="200" cy="200" r="198"/><circle cx="200" cy="40" r="5" fill="#3DDBB0"/><circle cx="313" cy="313" r="5" fill="#3DDBB0"/></svg>
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="logo" href="#top" aria-label="Kareem Mostafa">KM</a>
+      <ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#work">Work</a></li><li><a href="#contact">Contact</a></li></ul>
+    </nav>
+    <div class="hero-grid" id="top">
+      <div class="hero-text">
+        <span class="tag">Freelance Web Designer</span>
+        <h1>Kareem Mostafa</h1>
+        <p class="lead">I design and build clean, responsive websites, online stores and offline POS systems with HTML, CSS and JavaScript.</p>
+        <div class="cta">
+          <a class="btn main" href="tel:+201276776298">Call me</a>
+          <a class="btn alt" href="https://wa.me/201276776298" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn alt" href="mailto:kareemmostafa2392005@gmail.com">Email me</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="arch"><img src="photo.jpg" alt="Portrait of Kareem Mostafa" width="640" height="800"></div>
+        <span class="fchip c1">HTML</span><span class="fchip c2">CSS</span><span class="fchip c3">JavaScript</span>
+      </div>
+    </div>
+  </div>
+</header>
+<svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 80V44C240 4 480 4 720 34s480 38 720 -2v48z"/></svg>
+<main>
+  <section class="about" id="about"><div class="wrap">
+    <h2>About me</h2>
+    <div class="about-grid">
+      <p>I’m a fourth-year student at the Faculty of Computers and Information, Delta University. I work as a freelance web designer, building responsive websites, online stores and POS systems for clients.</p>
+      <figure class="code">
+        <div class="code-bar"><i></i><i></i><i></i><span>kareem.js</span></div>
+<pre><code><span class="v">const</span> kareem = {
+  <span class="k">role</span>: <span class="s">"Freelance Web Designer"</span>,
+  <span class="k">study</span>: <span class="s">"Delta University, 4th year"</span>,
+  <span class="k">location</span>: <span class="s">"ElSinbillawin, Dakahlia, Egypt"</span>,
+  <span class="k">skills</span>: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JavaScript"</span>],
+};</code></pre>
+      </figure>
+    </div>
+  </div></section>
+  <section class="band" id="skills"><div class="wrap">
+    <h2>Skills</h2>
+    <ul class="chips"><li>Web Design</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive Web Design</li><li>Online Stores</li><li>POS Systems</li></ul>
+  </div></section>
+  <section id="work"><div class="wrap">
+    <h2>Work</h2>
+    <div class="work-grid">
+      <a class="site" href="https://sheko-store-lilac.vercel.app/" target="_blank" rel="noopener">
+        <div class="bar"><i></i><i></i><i></i><span>sheko-store-lilac.vercel.app</span></div>
+        <div class="screen purple"><div class="s1"></div><div></div><div></div><div></div></div>
+        <div class="cap"><strong>SHEKO STORE</strong><b>Visit site</b><span>An online store I designed and built, with products, cart and WhatsApp ordering.</span></div>
+        <div class="tags"><i>Online Store</i><i>HTML</i><i>CSS</i><i>JavaScript</i></div>
+      </a>
+      <a class="site" href="https://kimo-cafe.tiiny.site" target="_blank" rel="noopener">
+        <div class="bar"><i></i><i></i><i></i><span>kimo-cafe.tiiny.site</span></div>
+        <div class="screen"><div class="s1"></div><div></div><div></div><div></div></div>
+        <div class="cap"><strong>Kimo Cafe</strong><b>Visit site</b><span>A café website I designed and built, with menu and booking.</span></div>
+        <div class="tags"><i>HTML</i><i>CSS</i><i>JavaScript</i></div>
+      </a>
+      <a class="site" href="https://wa.me/201276776298?text=I%20want%20a%20POS%20system%20like%20Family%20Food" target="_blank" rel="noopener">
+        <div class="bar"><i></i><i></i><i></i><span>Family Food - Offline POS</span></div>
+        <div class="screen orange"><div class="s1"></div><div></div><div></div><div></div></div>
+        <div class="cap"><strong>Family Food POS</strong><b>Ask me</b><span>Offline cashier system for a restaurant: full menu with M/L sizes, tables, delivery, debts, stock, reports and printing.</span></div>
+        <div class="tags"><i>JavaScript</i><i>LocalStorage</i><i>Offline</i><i>Printing</i></div>
+      </a>
+    </div>
+  </div></section>
+  <section id="contact"><div class="wrap">
+    <h2>Get in touch</h2>
+    <div class="contact">
+      <a class="row" href="tel:+201276776298"><small>Phone</small><b>+20 127 677 6298</b></a>
+      <a class="row" href="https://wa.me/201276776298" target="_blank" rel="noopener"><small>WhatsApp</small><b>+20 127 677 6298</b></a>
+      <a class="row" href="tel:+201093281023"><small>Phone</small><b>+20 109 328 1023</b></a>
+      <a class="row" href="mailto:kareemmostafa2392005@gmail.com"><small>Email</small><b>kareemmostafa2392005@gmail.com</b></a>
+      <div class="row wide"><small>Location</small><b>Senbellawein, Dakahlia, Egypt</b></div>
+    </div>
+  </div></section>
+  <section class="qrsec"><div class="wrap">
+    <div class="qr">
+      <div id="qrbox" role="img" aria-label="QR code that opens this page"></div>
+      <div><h2>Scan to share</h2><p>Point your phone camera at the code to open this page.</p></div>
+    </div>
+  </div></section>
+</main>
+<footer>© 2026 Kareem Mostafa</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+try{new QRCode(document.getElementById('qrbox'),{text:location.href.split('#')[0],width:256,height:256,colorDark:"#0B1F3A",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M});}catch(e){document.getElementById('qrbox').textContent='Could not generate the QR code';}
+</script>
+</body>
+</html>
